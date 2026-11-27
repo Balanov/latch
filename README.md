@@ -187,6 +187,10 @@ See [SECURITY.md](SECURITY.md) and [docs/RESEARCH.md](docs/RESEARCH.md).
 
 MIT. No CLA. Language ports, conformance fixtures, and real-provider adapters are welcome. Run tests and benchmarks before a PR. Security reports follow `SECURITY.md`, not public issues.
 
+## Related
+
+- [PACT](https://github.com/Balanov/pact) — the same four-step shape for the leg that moves money: quote, consent, commit, receipt, chained by digests. Verified offline by [attest](https://github.com/Balanov/attest).
+
 ## Cite
 
 See [CITATION.cff](CITATION.cff).
