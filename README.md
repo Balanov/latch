@@ -191,6 +191,9 @@ MIT. No CLA. Language ports, conformance fixtures, and real-provider adapters ar
 
 - [PACT](https://github.com/Balanov/pact) — the same four-step shape for the leg that moves money: quote, consent, commit, receipt, chained by digests. Verified offline by [attest](https://github.com/Balanov/attest).
 
+- [pact-conformance](https://github.com/Balanov/pact-conformance) — a GitHub Action that verifies a payment trail in CI and ships a badge.
+- [awesome-pact](https://github.com/Balanov/awesome-pact) — implementations, merchants, adapters and writing about verifiable agent payments. Add yours in one line.
+
 ## Cite
 
 See [CITATION.cff](CITATION.cff).
