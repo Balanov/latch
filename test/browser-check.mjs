@@ -257,8 +257,15 @@ try {
       if (error.message === "The preview server is still running.") throw error;
     }
   }
-  await rm(profile, { recursive: true, force: true, maxRetries: 20, retryDelay: 100 });
+  // The report is the evidence: write it before the cleanup, and never let a cleanup
+  // failure fail the run. Chrome can still hold files in the profile directory, and a
+  // failed cleanup used to take the report with it.
   await writeFile(path.join(output, "report.json"), JSON.stringify(report, null, 2));
+  try {
+    await rm(profile, { recursive: true, force: true, maxRetries: 20, retryDelay: 100 });
+  } catch (error) {
+    console.warn("Browser profile cleanup did not finish: " + (error && error.message ? error.message : String(error)));
+  }
   console.log(localPreview ? "Temporary browser, provider, and preview stopped" : "Temporary browser stopped; public services unchanged");
 }
 
