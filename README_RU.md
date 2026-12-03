@@ -3,6 +3,7 @@
   <p><strong>Коннектор между агентом клиента и сервисом бизнеса.</strong></p>
   <p>Одна карточка · один POST endpoint · пять операций · MIT</p>
   <p><a href="README.md">English</a> · <a href="#запуск">Запуск</a> · <a href="#граница-безопасности">Граница безопасности</a> · <a href="SPEC.md">Спецификация</a> · <a href="https://balanov.pro/latch/">Живое демо</a></p>
+  <p><code>npm i -g latch-protocol</code></p>
 </div>
 
 Краткое русское введение. Полная спецификация, клиентская библиотека, хранение, MCP bridge и ограничения — в [английском README](README.md).
@@ -27,6 +28,7 @@ status  → задача + provider_assertion receipt
 <div align="center">
   <img src="docs/readme/demo.gif" alt="Записанный локальный обмен LATCH: discovery, ask, quote, approval, commit и status" width="100%">
   <p><sub>Шесть записанных шагов против настоящего локального Node reference server. Симуляция, а не реальный заказ.</sub></p>
+  <p><code>npm i -g latch-protocol</code></p>
 </div>
 
 ## Запуск
