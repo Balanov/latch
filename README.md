@@ -10,6 +10,7 @@
     <a href="https://balanov.pro/latch/">Live demo</a> ·
     <a href="README_RU.md">Русский</a>
   </p>
+  <p><code>npm i -g latch-protocol</code></p>
 </div>
 
 **The problem.** Connecting a customer's agent to a business service means writing the same approval flow again for every service.
@@ -29,6 +30,7 @@
 <div align="center">
   <img src="docs/readme/demo.gif" alt="Recorded LATCH trace: discovery, ask, quote, approval, commit and status, with digest verification and provider assertion receipt" width="100%">
   <p><sub>Six recorded steps against the real local Node reference server. The provider and outcome are simulations: no payment, manufacturing or delivery. <a href="examples/trace.json">Trace</a>.</sub></p>
+  <p><code>npm i -g latch-protocol</code></p>
 </div>
 
 LATCH does not replace MCP, A2A, OpenAPI, UCP/ACP/AP2, identity, or payment systems. It provides a small boundary:
