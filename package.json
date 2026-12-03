@@ -1,6 +1,6 @@
 {
   "name": "latch-protocol",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "One tiny HTTPS contract between any agent and any service.",
   "homepage": "https://balanov.pro/latch/",
   "repository": {
@@ -23,7 +23,13 @@
     "bench:compare": "node bench/competitors/compare.mjs && node scripts/export-comparison.mjs",
     "build": "npm run build --prefix app"
   },
-  "keywords": ["agents", "llm", "protocol", "connector", "agentic-web"],
+  "keywords": [
+    "agents",
+    "llm",
+    "protocol",
+    "connector",
+    "agentic-web"
+  ],
   "author": "Anton Balanov",
   "license": "MIT"
 }
