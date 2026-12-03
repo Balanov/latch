@@ -12,6 +12,18 @@
   </p>
 </div>
 
+**The problem.** Connecting a customer's agent to a business service means writing the same approval flow again for every service.
+
+**What you get.**
+
+- One tiny HTTPS contract: quote, approve, commit, receipt.
+- Quote and commit flow one way, offer and receipt come back the other way.
+- Approval sits in the middle - the human decides what the agent may spend.
+- Zero dependencies, MIT.
+- Any language on the other side - it is HTTP and JSON.
+- A reference connector and a test suite, so the contract is checkable.
+
+
 [![CI](https://github.com/Balanov/latch/actions/workflows/ci.yml/badge.svg)](https://github.com/Balanov/latch/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Balanov/latch)](https://github.com/Balanov/latch/releases/latest)
 
 <div align="center">
