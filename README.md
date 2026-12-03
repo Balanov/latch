@@ -230,3 +230,4 @@ See [CITATION.cff](CITATION.cff).
 - [verdict](https://github.com/Balanov/verdict) — a local semantic verifier for agent tool calls.
 - [equal](https://github.com/Balanov/equal) — turns real API traffic into a local sandbox and an OpenAPI spec.
 
+- [agent platform, rights and contracts](https://balanov.pro/ai-agent-platform/) - practical page on balanov.pro (in Russian)
