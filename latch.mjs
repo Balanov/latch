@@ -6,7 +6,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import readline from "node:readline";
 
-export const VERSION = "0.2.0";
+export const VERSION = "0.2.2";
 export const PROTOCOL = "0.1";
 export const SPEC_URL = "https://github.com/Balanov/latch/blob/main/SPEC.md";
 export const REPOSITORY_URL = "https://github.com/Balanov/latch";
