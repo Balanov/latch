@@ -23,7 +23,7 @@ status  → задача + provider_assertion receipt
 
 Реализация на Node.js 20+: client/server/CLI в одном ESM-файле, ноль runtime-зависимостей. Есть необязательное single-writer persistent хранилище, caller-scoped аутентификация и MCP stdio bridge. Для других агентов и языков достаточно обычного HTTP.
 
-> **Experimental wire 0.1; реализация 0.2.0.** Заказы в демо — симуляции: оплата, производство и доставка не выполняются.
+> **Experimental wire 0.1; реализация 0.2.2.** Заказы в демо — симуляции: оплата, производство и доставка не выполняются.
 
 <div align="center">
   <img src="docs/readme/demo.gif" alt="Записанный локальный обмен LATCH: discovery, ask, quote, approval, commit и status" width="100%">
@@ -65,6 +65,8 @@ node latch.mjs status http://127.0.0.1:8787 task_YOUR_TASK
 ```
 
 При повторе того же commit в библиотеке необходимо использовать тот же idempotency key.
+
+**Следите за проектом.** [Поставьте звезду](https://github.com/Balanov/latch), если контракт работает · [Релизы](https://github.com/Balanov/latch/releases) · [История изменений](CHANGELOG.md) · [Живая страница](https://balanov.pro/latch/)
 
 ## Подключение сервиса
 
