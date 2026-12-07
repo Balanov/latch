@@ -25,7 +25,7 @@
 - A reference connector and a test suite, so the contract is checkable.
 
 
-[![CI](https://github.com/Balanov/latch/actions/workflows/ci.yml/badge.svg)](https://github.com/Balanov/latch/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Balanov/latch)](https://github.com/Balanov/latch/releases/latest)
+[![CI](https://github.com/Balanov/latch/actions/workflows/ci.yml/badge.svg)](https://github.com/Balanov/latch/actions/workflows/ci.yml) [![Latest release](https://img.shields.io/github/v/release/Balanov/latch)](https://github.com/Balanov/latch/releases/latest) [![GitHub stars](https://img.shields.io/github/stars/Balanov/latch?style=social)](https://github.com/Balanov/latch)
 
 <div align="center">
   <img src="docs/readme/demo.gif" alt="Recorded LATCH trace: discovery, ask, quote, approval, commit and status, with digest verification and provider assertion receipt" width="100%">
@@ -49,7 +49,7 @@ status  → task + provider_assertion receipt
 - Optional MCP stdio bridge. HTTP alone is enough for other agents and languages.
 - No registry, account, telemetry, hosted proxy, automatic installer, or payment rail.
 
-> **Experimental wire version 0.1; implementation 0.2.0.** Demo orders are simulations: nothing is paid for, manufactured, or delivered.
+> **Experimental wire version 0.1; implementation 0.2.2.** Demo orders are simulations: nothing is paid for, manufactured, or delivered.
 
 <div align="center">
   <img src="docs/readme/architecture.png" alt="LATCH approval flow: inspect exact terms, approve the digest locally, commit with Idempotency-Key, then receive a provider assertion" width="100%">
@@ -92,6 +92,8 @@ node latch.mjs status http://127.0.0.1:8787 task_YOUR_TASK
 ```
 
 Library users must reuse the same idempotency key when retrying the same commit.
+
+**Track it.** [Star the repository](https://github.com/Balanov/latch) if the contract does its job · [Releases](https://github.com/Balanov/latch/releases) · [Changelog](CHANGELOG.md) · [Live page](https://balanov.pro/latch/)
 
 ## Connect a provider
 
