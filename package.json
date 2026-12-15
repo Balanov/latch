@@ -1,6 +1,6 @@
 {
   "name": "latch-protocol",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "One tiny HTTPS contract between any agent and any service.",
   "homepage": "https://balanov.pro/latch/",
   "repository": {
@@ -32,5 +32,5 @@
   ],
   "author": "Anton Balanov",
   "license": "MIT",
-  "mcpName": "io.github.balanov/latch"
+  "mcpName": "io.github.Balanov/latch"
 }
