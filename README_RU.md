@@ -2,7 +2,7 @@
   <img src="docs/readme/hero.png" alt="LATCH соединяет агента клиента и сервис бизнеса: quote и commit в одну сторону, offer и receipt обратно, approval между ними" width="100%">
   <p><strong>Коннектор между агентом клиента и сервисом бизнеса.</strong></p>
   <p>Одна карточка · один POST endpoint · пять операций · MIT</p>
-  <p><a href="README.md">English</a> · <a href="#запуск">Запуск</a> · <a href="#граница-безопасности">Граница безопасности</a> · <a href="SPEC.md">Спецификация</a> · <a href="https://balanov.pro/latch/">Живое демо</a></p>
+  <p><a href="README.md">English</a> · <a href="#реестр-mcp">Реестр MCP</a> · <a href="#запуск">Запуск</a> · <a href="#граница-безопасности">Граница безопасности</a> · <a href="SPEC.md">Спецификация</a> · <a href="https://balanov.pro/latch/">Живое демо</a></p>
   <p><code>npm i -g latch-protocol</code></p>
 </div>
 
@@ -30,6 +30,24 @@ status  → задача + provider_assertion receipt
   <p><sub>Шесть записанных шагов против настоящего локального Node reference server. Симуляция, а не реальный заказ.</sub></p>
   <p><code>npm i -g latch-protocol</code></p>
 </div>
+
+## Реестр MCP
+
+LATCH внесён в официальный реестр MCP как io.github.Balanov/latch (версия 0.2.4).
+Запись реестра: https://registry.modelcontextprotocol.io/v0/servers/io.github.Balanov%2Flatch/versions/0.2.4
+
+Необязательный MCP-мост запускается прямо из опубликованного пакета:
+
+```json
+{
+  "mcpServers": {
+    "latch": {
+      "command": "npx",
+      "args": ["--yes", "latch-protocol", "mcp"]
+    }
+  }
+}
+```
 
 ## Запуск
 

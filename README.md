@@ -7,7 +7,7 @@
     <a href="#connect-a-provider">Connect a provider</a> ·
     <a href="SPEC.md">Specification</a> ·
     <a href="#boundaries">Boundaries</a> ·
-    <a href="https://balanov.pro/latch/">Live demo</a> ·
+    <a href="https://balanov.pro/latch/">Live demo</a> · <a href="#listed-in-the-official-mcp-registry">MCP registry</a> ·
     <a href="README_RU.md">Русский</a>
   </p>
   <p><code>npm i -g latch-protocol</code></p>
@@ -32,6 +32,24 @@
   <p><sub>Six recorded steps against the real local Node reference server. The provider and outcome are simulations: no payment, manufacturing or delivery. <a href="examples/trace.json">Trace</a>.</sub></p>
   <p><code>npm i -g latch-protocol</code></p>
 </div>
+
+## Listed in the official MCP Registry
+
+LATCH is listed in the official MCP Registry as io.github.Balanov/latch (version 0.2.4).
+Registry entry: https://registry.modelcontextprotocol.io/v0/servers/io.github.Balanov%2Flatch/versions/0.2.4
+
+The optional MCP stdio bridge runs straight from the published package:
+
+```json
+{
+  "mcpServers": {
+    "latch": {
+      "command": "npx",
+      "args": ["--yes", "latch-protocol", "mcp"]
+    }
+  }
+}
+```
 
 LATCH does not replace MCP, A2A, OpenAPI, UCP/ACP/AP2, identity, or payment systems. It provides a small boundary:
 
