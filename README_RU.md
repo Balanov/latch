@@ -23,7 +23,7 @@ status  → задача + provider_assertion receipt
 
 Реализация на Node.js 20+: client/server/CLI в одном ESM-файле, ноль runtime-зависимостей. Есть необязательное single-writer persistent хранилище, caller-scoped аутентификация и MCP stdio bridge. Для других агентов и языков достаточно обычного HTTP.
 
-> **Experimental wire 0.1; реализация 0.2.2.** Заказы в демо — симуляции: оплата, производство и доставка не выполняются.
+> **Experimental wire 0.1; реализация 0.2.5.** Заказы в демо — симуляции: оплата, производство и доставка не выполняются.
 
 <div align="center">
   <img src="docs/readme/demo.gif" alt="Записанный локальный обмен LATCH: discovery, ask, quote, approval, commit и status" width="100%">
