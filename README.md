@@ -67,7 +67,7 @@ status  → task + provider_assertion receipt
 - Optional MCP stdio bridge. HTTP alone is enough for other agents and languages.
 - No registry, account, telemetry, hosted proxy, automatic installer, or payment rail.
 
-> **Experimental wire version 0.1; implementation 0.2.2.** Demo orders are simulations: nothing is paid for, manufactured, or delivered.
+> **Experimental wire version 0.1; implementation 0.2.5.** Demo orders are simulations: nothing is paid for, manufactured, or delivered.
 
 <div align="center">
   <img src="docs/readme/architecture.png" alt="LATCH approval flow: inspect exact terms, approve the digest locally, commit with Idempotency-Key, then receive a provider assertion" width="100%">
